@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Interview Preparation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI Interview Preparation</h1>
+    <p>Pick a job, a level and a question type. Gemini AI will create practice questions.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label for="role">Job Role</label>
+      <select id="role">
+        <option>Python Developer</option>
+        <option>Java Developer</option>
+        <option>Data Analyst</option>
+        <option>Web Developer</option>
+      </select>
+
+      <label for="level">Difficulty</label>
+      <select id="level">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+
+      <label for="type">Question Type</label>
+      <select id="type">
+        <option>Technical</option>
+        <option>HR</option>
+        <option>Both</option>
+      </select>
+
+      <label for="count">Number of Questions</label>
+      <select id="count">
+        <option>3</option>
+        <option selected>5</option>
+        <option>10</option>
+      </select>
+
+      <button id="generateBtn">Generate Questions</button>
+    </section>
+
+    <section id="results"></section>
+  </main>
+
+  <footer>Made by: YOUR NAME. Practice questions made by AI, not from any real company. Always check answers.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

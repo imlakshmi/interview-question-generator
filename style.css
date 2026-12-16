@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  color: #222;
+}
+header {
+  background: #3b5bdb;
+  color: white;
+  text-align: center;
+  padding: 24px 12px;
+}
+header h1 { margin: 0 0 8px; }
+main {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 4px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 17px;
+  border: none;
+  border-radius: 8px;
+  background: #3b5bdb;
+  color: white;
+  cursor: pointer;
+}
+button:hover { background: #2f4ac0; }
+button:disabled { background: #adb5bd; cursor: wait; }
+.question h3 { margin-top: 0; color: #3b5bdb; }
+footer {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
